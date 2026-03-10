@@ -6,9 +6,9 @@
 
 - 🌱 I’m currently learning **MERN STACK,Python**
 
-- 💬 Ask me about **Python,Javascript**
+- 💬 Ask me about **Python,Javascript,java**
 
-- 📫 How to reach me **sharmapriyuu666@gmali.com**
+- 📫 How to reach me **https://spriyanka.online/**
   
 <!-- <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -63,7 +63,7 @@
     </td>
 
   </tr>
- <tr>
+ <!-- <tr>
       <td align="center" width="96">
         <img src="https://skillicons.dev/icons?i=mongodb" width="40" height="40" alt="MongoDB" />
       <br>MongoDB
@@ -77,7 +77,7 @@
         <img src="https://skillicons.dev/icons?i=postman"width="40" height="40" alt="jQuery" />
       <br>Postman
     </td>
- </tr>
+ </tr> -->
 </table>
 <br/>
 
